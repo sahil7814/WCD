@@ -1,4 +1,4 @@
-export const himachalAdministrativeData = {
+export const HP = {
   Bilaspur: {
     assemblyConstituencies: ['Jhanduta (SC)', 'Ghumarwin', 'Bilaspur', 'Sri Naina Deviji'],
     developmentBlocks: ['Bilaspur Sadar', 'Ghumarwin', 'Jhandutta', 'Shri Naina Devi Ji']

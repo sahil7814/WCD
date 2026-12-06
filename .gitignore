@@ -1,6 +1,11 @@
-node_modules/
+node_modules
+*.db
+*.db-*
 .env
-*.log
-dist/
-coverage/
-postgresql-17.6-1-windows-x64.exe
+dist
+backend/seed-credentials.txt
+backend/.jwt-secret
+*.xlsx
+*.credentials.txt
+*.rejected.csv
+*.aadhaar-key

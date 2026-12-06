@@ -1,1 +1,0 @@
--- Users are created through POST /api/auth/register.
